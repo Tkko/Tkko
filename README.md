@@ -69,9 +69,9 @@
 <!-- posts:start -->
 <table>
   <tr>
-    <td width="33%" align="center" valign="middle"><a href="https://tornike.dev/blogs/why_android_is_better_than_ios/"><img src="https://tornike.dev/_astro/cover.BFx07A_Y.jpg" width="240" alt="Why Android Is Better Than iOS"></a></td>
-    <td width="33%" align="center" valign="middle"><a href="https://tornike.dev/blogs/flutter_advanced_theming/"><img src="https://tornike.dev/_astro/cover.CSMF3Vti.jpg" width="240" alt="Flutter Advanced Theming"></a></td>
-    <td width="33%" align="center" valign="middle"><a href="https://tornike.dev/blogs/flutter_optimistic_state_management/"><img src="https://tornike.dev/_astro/cover.DbaeLS1V.jpg" width="240" alt="Optimistic State Management in Flutter"></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://tornike.dev/blogs/why_android_is_better_than_ios/"><img src="https://tornike.dev/_astro/cover.BFx07A_Y_1WE9pU.jpg" width="240" alt="Why Android Is Better Than iOS"></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://tornike.dev/blogs/flutter_advanced_theming/"><img src="https://tornike.dev/_astro/cover.CSMF3Vti_Z29F17u.jpg" width="240" alt="Flutter Advanced Theming"></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://tornike.dev/blogs/flutter_optimistic_state_management/"><img src="https://tornike.dev/_astro/cover.DbaeLS1V_1DzQOM.jpg" width="240" alt="Optimistic State Management in Flutter"></a></td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top"><a href="https://tornike.dev/blogs/why_android_is_better_than_ios/"><b>Why Android Is Better Than iOS</b></a></td>
